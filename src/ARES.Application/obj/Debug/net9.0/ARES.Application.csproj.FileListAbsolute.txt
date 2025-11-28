@@ -1,0 +1,15 @@
+C:\Users\HANCER MERCEDE\source\repos\ARES\src\ARES.Application\bin\Debug\net9.0\ARES.Application.deps.json
+C:\Users\HANCER MERCEDE\source\repos\ARES\src\ARES.Application\bin\Debug\net9.0\ARES.Application.dll
+C:\Users\HANCER MERCEDE\source\repos\ARES\src\ARES.Application\bin\Debug\net9.0\ARES.Application.pdb
+C:\Users\HANCER MERCEDE\source\repos\ARES\src\ARES.Application\bin\Debug\net9.0\ARES.Domain.dll
+C:\Users\HANCER MERCEDE\source\repos\ARES\src\ARES.Application\bin\Debug\net9.0\ARES.Domain.pdb
+C:\Users\HANCER MERCEDE\source\repos\ARES\src\ARES.Application\obj\Debug\net9.0\ARES.Application.csproj.AssemblyReference.cache
+C:\Users\HANCER MERCEDE\source\repos\ARES\src\ARES.Application\obj\Debug\net9.0\ARES.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HANCER MERCEDE\source\repos\ARES\src\ARES.Application\obj\Debug\net9.0\ARES.Application.AssemblyInfoInputs.cache
+C:\Users\HANCER MERCEDE\source\repos\ARES\src\ARES.Application\obj\Debug\net9.0\ARES.Application.AssemblyInfo.cs
+C:\Users\HANCER MERCEDE\source\repos\ARES\src\ARES.Application\obj\Debug\net9.0\ARES.Application.csproj.CoreCompileInputs.cache
+C:\Users\HANCER MERCEDE\source\repos\ARES\src\ARES.Application\obj\Debug\net9.0\ARES.App.5652857C.Up2Date
+C:\Users\HANCER MERCEDE\source\repos\ARES\src\ARES.Application\obj\Debug\net9.0\ARES.Application.dll
+C:\Users\HANCER MERCEDE\source\repos\ARES\src\ARES.Application\obj\Debug\net9.0\refint\ARES.Application.dll
+C:\Users\HANCER MERCEDE\source\repos\ARES\src\ARES.Application\obj\Debug\net9.0\ARES.Application.pdb
+C:\Users\HANCER MERCEDE\source\repos\ARES\src\ARES.Application\obj\Debug\net9.0\ref\ARES.Application.dll
